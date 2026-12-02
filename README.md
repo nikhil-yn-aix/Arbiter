@@ -4,7 +4,7 @@
 
 **Decision models as starting points for cross-encoder rerankers: a preregistered study**
 
-Nikhil Y N · Mohamed Qurrain Shayeeb · Prithvi K M · Praneel S<br>
+Sangeetha V · Nikhil Y N · Mohamed Qurrain Shayeeb · Prithvi K M · Praneel S<br>
 <sub>Department of Computer Science and Engineering, Ramaiah Institute of Technology, Bengaluru</sub>
 
 [paper (journal)](paper/journal/journal_main.pdf) · [paper (conference)](paper/conference/conf_main.pdf) · [demo video](video/arbiter_demo.mp4) · MIT
